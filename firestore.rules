@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // --- Permissive Development Rules ---
+    // This allows ANY user (authenticated or not) to read and write to any document.
+    // This is used to bypass "Missing or insufficient permissions" errors during MVP development.
+    // WARNING: Do not use these rules in a production environment.
+    // Triggering deployment...
+
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

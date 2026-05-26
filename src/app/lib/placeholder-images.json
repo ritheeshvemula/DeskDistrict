@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Modern office architecture",
+      "imageUrl": "https://picsum.photos/seed/procure-hero/1200/800",
+      "imageHint": "modern office"
+    },
+    {
+      "id": "vendor-avatar",
+      "description": "Professional vendor avatar",
+      "imageUrl": "https://picsum.photos/seed/vendor-1/100/100",
+      "imageHint": "professional person"
+    },
+    {
+      "id": "buyer-avatar",
+      "description": "Professional buyer avatar",
+      "imageUrl": "https://picsum.photos/seed/buyer-1/100/100",
+      "imageHint": "business person"
+    }
+  ]
+}
